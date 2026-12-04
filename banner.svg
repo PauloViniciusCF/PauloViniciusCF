@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="200" viewBox="0 0 850 200" role="img" aria-labelledby="bannerTitle bannerDesc">
-  <title id="bannerTitle">Paulo Vinicius — Portfólio Profissional</title>
+  <title id="bannerTitle">Paulo Vinícius — Portfólio Profissional</title>
   <desc id="bannerDesc">Banner com gradiente animado em azul escuro, preto profundo e azul elétrico.</desc>
 
   <defs>
@@ -117,10 +117,10 @@
     <!-- Texto -->
     <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
       <text x="425" y="103" font-size="56" font-weight="700" letter-spacing="1" fill="#2f81f7" opacity="0.4" filter="url(#titleGlow)">
-        Paulo Vinicius
+        Paulo Vinícius
         <animate attributeName="opacity" values="0.3;0.55;0.3" dur="6s" repeatCount="indefinite"/>
       </text>
-      <text x="425" y="103" font-size="56" font-weight="700" letter-spacing="1" fill="url(#titleGrad)">Paulo Vinicius</text>
+      <text x="425" y="103" font-size="56" font-weight="700" letter-spacing="1" fill="url(#titleGrad)">Paulo Vinícius</text>
 
       <rect x="385" y="120" width="80" height="2" rx="1" fill="url(#lineGrad)">
         <animate attributeName="width" values="60;150;60" dur="7s" repeatCount="indefinite"/>

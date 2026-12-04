@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.svg" alt="Paulo Vinicius — Portfólio Profissional" width="850"/>
+  <img src="banner.svg" alt="Paulo Vinícius — Portfólio Profissional" width="850"/>
 </div>
 
 <div align="center">
@@ -9,11 +9,11 @@
   />
 </div>
 
-## Sobre mim
+<h2 align="center">Sobre mim</h2>
 
-Técnico em informática com foco em **desenvolvimento web**, **manutenção de hardware** e **análise de dados** — do diagnóstico do equipamento à aplicação que roda nele.
+<p align="center">Técnico em informática com foco em <strong>desenvolvimento web</strong>, <strong>manutenção de hardware</strong> e <strong>análise de dados</strong> — do diagnóstico do equipamento à aplicação que roda nele.</p>
 
-<table>
+<table align="center">
   <tr>
     <td valign="top" width="50%">
       <h3>🎯 Focos</h3>
@@ -32,9 +32,9 @@ Técnico em informática com foco em **desenvolvimento web**, **manutenção de 
   </tr>
 </table>
 
-### 🛠️ Stack
+<h3 align="center">🛠️ Stack</h3>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
