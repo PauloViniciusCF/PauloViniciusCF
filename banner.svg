@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="200" viewBox="0 0 850 200" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Paulo Vinicius — Portfólio Profissional</title>
+  <desc id="bannerDesc">Banner com gradiente animado em azul escuro, preto profundo e azul elétrico.</desc>
+
+  <defs>
+    <!-- Fundo -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#03050c">
+        <animate attributeName="stop-color" values="#03050c;#081b3d;#03050c" dur="18s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="32%" stop-color="#0a2050">
+        <animate attributeName="stop-color" values="#0a2050;#02040a;#0a2050" dur="18s" begin="-4.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="62%" stop-color="#010207">
+        <animate attributeName="stop-color" values="#010207;#0b2a63;#010207" dur="18s" begin="-9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#06142e">
+        <animate attributeName="stop-color" values="#06142e;#010207;#06142e" dur="18s" begin="-13.5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Grade técnica -->
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#3b82f6" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gridFade" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="850" height="200" fill="url(#gridFade)"/>
+    </mask>
+
+    <!-- Brilhos -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2f81f7" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#1f5fd0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Feixe de luz -->
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Vinheta -->
+    <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
+      <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.5"/>
+    </radialGradient>
+
+    <!-- Texto -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#dbeafe"/>
+      <stop offset="78%" stop-color="#7cb6ff"/>
+      <stop offset="100%" stop-color="#2f81f7"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2f81f7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2f81f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2f81f7" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2f81f7" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <filter id="titleGlow" x="-25%" y="-80%" width="150%" height="260%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+
+    <clipPath id="frame">
+      <rect width="850" height="200" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Base -->
+    <rect width="850" height="200" fill="url(#bg)"/>
+    <rect width="850" height="200" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <!-- Brilhos animados -->
+    <circle cx="140" cy="30" r="170" fill="url(#glow)">
+      <animate attributeName="cx" values="140;215;140" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="30;75;30" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="715" cy="175" r="190" fill="url(#glow)">
+      <animate attributeName="cx" values="715;645;715" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="175;130;175" dur="16s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Feixes de luz em movimento -->
+    <g transform="rotate(16 425 100)">
+      <rect x="-300" y="-120" width="170" height="440" fill="url(#beam)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;1500 0" dur="12s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="-300" y="-120" width="70" height="440" fill="url(#beam)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;1500 0" dur="12s" begin="-6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect width="850" height="200" fill="url(#vignette)"/>
+
+    <!-- Cantos -->
+    <g fill="none" stroke="#58a6ff" stroke-width="1.5" stroke-linecap="round" opacity="0.35">
+      <path d="M30 46V30H46"/>
+      <path d="M804 30H820V46"/>
+      <path d="M30 154V170H46"/>
+      <path d="M820 154V170H804"/>
+    </g>
+
+    <!-- Texto -->
+    <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+      <text x="425" y="103" font-size="56" font-weight="700" letter-spacing="1" fill="#2f81f7" opacity="0.4" filter="url(#titleGlow)">
+        Paulo Vinicius
+        <animate attributeName="opacity" values="0.3;0.55;0.3" dur="6s" repeatCount="indefinite"/>
+      </text>
+      <text x="425" y="103" font-size="56" font-weight="700" letter-spacing="1" fill="url(#titleGrad)">Paulo Vinicius</text>
+
+      <rect x="385" y="120" width="80" height="2" rx="1" fill="url(#lineGrad)">
+        <animate attributeName="width" values="60;150;60" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="x" values="395;350;395" dur="7s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="425" y="151" font-size="14" font-weight="500" letter-spacing="6" fill="#9cc3ff" opacity="0.9">Portfólio Profissional</text>
+    </g>
+  </g>
+
+  <!-- Contorno -->
+  <rect x="0.5" y="0.5" width="849" height="199" rx="15.5" fill="none" stroke="url(#borderGrad)" stroke-width="1"/>
+</svg>
